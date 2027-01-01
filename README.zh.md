@@ -12,7 +12,7 @@
   <a href="https://www.langningchen.com"><img alt="个人主页" src="https://img.shields.io/badge/个人主页-langningchen.com-87dbac?style=flat-square&amp;labelColor=24292f" /></a>
   <a href="mailto:i@langningchen.com"><img alt="邮箱" src="https://img.shields.io/badge/邮箱-i%40langningchen.com-f0f0f0?style=flat-square&amp;labelColor=24292f" /></a>
   <a href="https://www.linkedin.com/in/langningchen"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-联系我-0A66C2?style=flat-square&amp;logo=linkedin&amp;logoColor=white" /></a>
-  <a href="https://github.com/langningchen?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/langningchen?style=flat-square&amp;logo=github&amp;label=关注" /></a>
+  <a href="https://github.com/langningchen?tab=followers"><img alt="GitHub 关注者" src="https://img.shields.io/github/followers/langningchen?style=flat-square&amp;logo=github&amp;label=%E5%85%B3%E6%B3%A8" /></a>
 </p>
 
 <p align="center">
