@@ -33,8 +33,8 @@
       <h3>CPH-NG</h3>
       <p>面向 VS Code 的算法竞赛工作流：支持样例抓取、本地评测、特判（Special Judge）、对拍测试与多平台提交。</p>
       <p>
-        <a href="https://github.com/langningchen/cph-ng"><img alt="CPH-NG 星标数" src="https://img.shields.io/github/stars/langningchen/cph-ng?style=flat-square&amp;logo=github&amp;label=星标" /></a>
-        <a href="https://marketplace.visualstudio.com/items?itemName=langningchen.cph-ng"><img alt="CPH-NG 安装量" src="https://img.shields.io/visual-studio-marketplace/i/langningchen.cph-ng?style=flat-square&amp;logo=visualstudiocode&amp;label=安装量&amp;color=87dbac" /></a>
+        <a href="https://github.com/langningchen/cph-ng"><img alt="CPH-NG 星标数" src="https://img.shields.io/github/stars/langningchen/cph-ng?style=flat-square&amp;logo=github&amp;label=%E6%98%9F%E6%A0%87" /></a>
+        <a href="https://marketplace.visualstudio.com/items?itemName=langningchen.cph-ng"><img alt="CPH-NG 安装量" src="https://img.shields.io/visual-studio-marketplace/i/langningchen.cph-ng?style=flat-square&amp;logo=visualstudiocode&amp;label=%E5%AE%89%E8%A3%85%E9%87%8F&amp;color=87dbac" /></a>
       </p>
       <p><a href="https://github.com/langningchen/cph-ng">源代码</a> | <a href="https://marketplace.visualstudio.com/items?itemName=langningchen.cph-ng">Visual Studio 应用市场</a></p>
     </td>
@@ -45,7 +45,7 @@
       <h3>XMOJ Script</h3>
       <p>一款改善 XMOJ 解题、讨论与日常使用体验的浏览器用户脚本。后续持续开发维护于 XMOJ-Script-dev 组织下。</p>
       <p>
-        <a href="https://github.com/XMOJ-Script-dev/XMOJ-Script"><img alt="XMOJ Script 星标数" src="https://img.shields.io/github/stars/XMOJ-Script-dev/XMOJ-Script?style=flat-square&amp;logo=github&amp;label=星标" /></a>
+        <a href="https://github.com/XMOJ-Script-dev/XMOJ-Script"><img alt="XMOJ Script 星标数" src="https://img.shields.io/github/stars/XMOJ-Script-dev/XMOJ-Script?style=flat-square&amp;logo=github&amp;label=%E6%98%9F%E6%A0%87" /></a>
         <a href="https://github.com/XMOJ-Script-dev/XMOJ-Script"><img alt="当前仓库" src="https://img.shields.io/badge/仓库-当前维护-87dbac?style=flat-square" /></a>
       </p>
       <p><a href="https://github.com/XMOJ-Script-dev/XMOJ-Script">当前仓库</a> | <a href="https://github.com/langningchen/XMOJ-Script">早期个人版本</a></p>
